@@ -3,6 +3,7 @@ name: Deploy to GoDaddy
 # On every push to main, uploads the .html pages, styles.css, script.js, robots.txt, sitemap.xml and assets/ to GoDaddy over SFTP.
 # Needs repository secrets SFTP_USERNAME and SFTP_PASSWORD (see README).
 # It never deletes anything and only uploads into a folder that holds both index.html and wp-config.php.
+# Afterwards it tries to flush the GoDaddy cache over SSH and checks which version the live homepage serves.
 
 on:
   push:
@@ -34,7 +35,7 @@ jobs:
         if: env.SFTP_USERNAME != ''
         run: |
           set -euo pipefail
-          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp sshpass
           mkdir -p ~/.ssh && echo "$SFTP_HOST_KEY" > ~/.ssh/known_hosts
           sftp() { lftp -c "set sftp:connect-program 'ssh -a -x -o StrictHostKeyChecking=yes'; set net:max-retries 2; set net:timeout 30; open --env-password -u \"$SFTP_USERNAME\" sftp://$SFTP_SERVER; $1"; }
 
@@ -52,4 +53,21 @@ jobs:
           sed -i -e "s|href=\"styles.css\"|href=\"styles.css?v=$v\"|" -e "s|src=\"script.js\"|src=\"script.js?v=$v\"|" *.html
 
           sftp "cd '$root'; put styles.css; put script.js; put robots.txt; put sitemap.xml; mirror -R --no-perms --parallel=4 --exclude-glob '*.png' assets assets; mput *.html"
-          echo "::notice::Uploaded. Now flush the cache in GoDaddy: Hosting Settings > Flush Cache > Flush Now."
+          echo "Uploaded."
+
+          # Flush GoDaddy's caches so visitors get the new files without waiting up to 31 days.
+          # A failure here only leaves a warning; the upload above has already finished.
+          if SSHPASS="$LFTP_PASSWORD" timeout 120 sshpass -e ssh -a -x -o StrictHostKeyChecking=yes "$SFTP_USERNAME@$SFTP_SERVER" "cd '$root' && wp wpaas cache flush" </dev/null; then
+            echo "Cache flush command ran."
+          else
+            echo "::warning::Couldn't flush the cache automatically. Flush it in GoDaddy: Hosting Settings > Flush Cache > Flush Now."
+          fi
+
+          # Check which version visitors get.
+          sleep 20
+          live=$(curl -s -m 30 https://incamedicine.com.au/ | grep -o 'styles.css?v=[a-f0-9]*' | head -1 || true)
+          if [ "$live" = "styles.css?v=$v" ]; then
+            echo "::notice::The live homepage shows this version."
+          else
+            echo "::warning::The live homepage still shows '${live:-no version}'. Flush the cache in GoDaddy: Hosting Settings > Flush Cache > Flush Now."
+          fi
