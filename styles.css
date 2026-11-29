@@ -277,3 +277,16 @@ h1 em { color: var(--forest); font: italic 700 .88em/.9 var(--display); letter-s
 .service-prose ul { padding-left: 1.4em; }
 .footer-bottom a { text-decoration: underline; text-underline-offset: 3px; }
 .footer-bottom a:hover, .footer-bottom a:focus-visible { color: var(--ink, inherit); }
+
+/* Online section */
+.online { background: var(--paper); }
+.online-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 8%; align-items: start; }
+.online-grid h3 { margin: 0 0 10px; font: 600 30px/1.05 var(--display); letter-spacing: -.025em; }
+.online-grid p { max-width: 520px; color: var(--muted-warm); font-size: 15px; line-height: 1.85; }
+.online-more h3:not(:first-child) { margin-top: 28px; }
+.online-more .text-link { display: inline-block; margin-top: 8px; }
+.online-times { margin: 18px 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.online-times li { padding: 13px 0; border-bottom: 1px solid var(--line); font: 600 22px/1.25 var(--display); }
+.online-times time { display: block; }
+.online-session .button { margin-top: 6px; }
+@media (max-width: 820px) { .online-grid { grid-template-columns: 1fr; gap: 40px; } }
