@@ -275,6 +275,12 @@ h1 em { color: var(--forest); font: italic 700 .88em/.9 var(--display); letter-s
 .service-prose .coc-title { font-size: clamp(26px, 3vw, 34px); }
 .service-prose .coc-sub { margin-left: 1.6em; }
 .service-prose ul { padding-left: 1.4em; }
+.service-callout { margin: 48px 0 0; padding: 24px 24px 8px; background: var(--paper); border: 1px solid var(--line); }
+.service-callout h2 { margin-top: 0; font-size: clamp(28px, 3.4vw, 36px); }
+.service-callout ul { margin: 0 0 16px; }
+.service-prose ol.service-source { padding-left: 1.4em; }
+.service-prose ol.service-source li { overflow-wrap: anywhere; }
+.service-prose p a, .service-prose ol a { text-decoration: underline; text-underline-offset: 3px; }
 .footer-bottom a { text-decoration: underline; text-underline-offset: 3px; }
 .footer-bottom a:hover, .footer-bottom a:focus-visible { color: var(--ink, inherit); }
 
