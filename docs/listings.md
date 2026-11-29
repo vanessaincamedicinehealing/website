@@ -26,7 +26,7 @@ These names may differ or be missing in the live list. Check them before choosin
 
 ### Business description (under 750 characters)
 
-Inca Medicine is the Sydney practice of Vanessa Yana Kuntur, a practitioner of Q’ero-inspired energy work with seven years of training in South American ancestral medicines, including six years of study at the Inca Medicine School in Cusco, Peru. We offer personal consultations, spiritual counselling and life coaching, Chumpi chakra realignment, cacao ceremonies, sound journeys and crystal bowl sound baths, an online women’s circle, sacred incense-making workshops and Q’ero Ñusta/Paqo training. Spiritual and cultural practice, not medical or psychological treatment. Book at incamedicine.com.au.
+Inca Medicine is the Sydney practice of Vanessa Yana Kuntur, a practitioner of Q’ero-inspired energy work with eight years of training in South American ancestral medicines, including six years of study at the Inca Medicine School in Cusco, Peru. We offer personal consultations, spiritual counselling and life coaching, Chumpi chakra realignment, cacao ceremonies, sound journeys and crystal bowl sound baths, an online women’s circle, sacred incense-making workshops and Q’ero Ñusta/Paqo training. Spiritual and cultural practice, not medical or psychological treatment. Book at incamedicine.com.au.
 
 ### Contact fields
 - Phone: [PHONE]
@@ -55,7 +55,7 @@ Post type: "Update" or "Event". Add the button "Book" or "Learn more" linking to
 
 **Post 1: Introducing the practice (about 120 words)**
 
-Inca Medicine is the Sydney practice of Vanessa Yana Kuntur. Vanessa has seven years of training and experience in South American ancestral medicines, including six years of study with the Apaza family at the Inca Medicine School in Cusco, Peru.
+Inca Medicine is the Sydney practice of Vanessa Yana Kuntur. Vanessa has eight years of training and experience in South American ancestral medicines, including six years of study with the Apaza family at the Inca Medicine School in Cusco, Peru.
 
 Her work draws on nature, the elements and the Apus, the sacred mountain spirits of the Andes. Sessions include personal consultations, spiritual counselling and life coaching, and Chumpi chakra realignment, a traditional energetic practice inspired by Q’ero teachings.
 
@@ -115,7 +115,7 @@ Q’ero-inspired shamanic practitioner in Sydney: consultations, ceremony, sound
 
 Inca Medicine is the Sydney practice of Vanessa “Yana Kuntur” Black Condor, a practitioner of Inca medicine and Q’ero-inspired energy work.
 
-Vanessa has seven years of training and experience in South American ancestral medicines, including six years of study with the Apaza family at the Inca Medicine School in Cusco, Peru. She has also studied womb-clearing and earth-offering practices with Mama Irma Morales and learned from maestros in Peru and Brazil. She is a co-founder of the Paco Shaman Association, registered in 2022, and is certified by the Waira Qeros Peruvian Paco Shaman Association. Her family roots are Charrúa mestiza from Uruguay.
+Vanessa has eight years of training and experience in South American ancestral medicines, including six years of study with the Apaza family at the Inca Medicine School in Cusco, Peru. She has also studied womb-clearing and earth-offering practices with Mama Irma Morales and learned from maestros in Peru and Brazil. She is a co-founder of the Paco Shaman Association, registered in 2022, and is certified by the Waira Qeros Peruvian Paco Shaman Association. Her family roots are Charrúa mestiza from Uruguay.
 
 Her work draws on nature, the elements and the Apus, the sacred mountain spirits of the Andes, alongside the Andean animals Amaru (serpent), Otorongo (jaguar) and Kuntur (condor).
 
@@ -165,7 +165,7 @@ Inca Medicine Sydney: Q’ero-inspired consultations, ceremony and sound
 
 ### About (about 190 words)
 
-Inca Medicine is the Sydney practice of Vanessa Yana Kuntur, a practitioner of Q’ero-inspired energy work. Vanessa has seven years of training in South American ancestral medicines, including six years of study at the Inca Medicine School in Cusco, Peru.
+Inca Medicine is the Sydney practice of Vanessa Yana Kuntur, a practitioner of Q’ero-inspired energy work. Vanessa has eight years of training in South American ancestral medicines, including six years of study at the Inca Medicine School in Cusco, Peru.
 
 Offerings include personal consultations, spiritual counselling and life coaching, Chumpi chakra realignment, shamanic crystal bowl sound baths, cacao ceremonies and shamanic sound journeys, an online women’s circle and sacred incense-making workshops. Vanessa also teaches Q’ero Ñusta and Paqo traditions.
 
@@ -197,7 +197,7 @@ A quiet evening of shared cacao and a guided shamanic sound journey in Sydney, l
 
 Join us for a cacao ceremony and shamanic sound journey in Sydney, led by Vanessa Yana Kuntur of Inca Medicine.
 
-Vanessa has seven years of training in South American ancestral medicines, including six years of study at the Inca Medicine School in Cusco, Peru. Her ceremonies draw on Q’ero-inspired practice and a respect for nature, the elements and the Apus, the sacred mountain spirits of the Andes.
+Vanessa has eight years of training in South American ancestral medicines, including six years of study at the Inca Medicine School in Cusco, Peru. Her ceremonies draw on Q’ero-inspired practice and a respect for nature, the elements and the Apus, the sacred mountain spirits of the Andes.
 
 **What to expect**
 We gather in a circle and open the space together. Cacao is prepared and shared, and you are welcome to set an intention if you wish. The ceremony then moves into a sound journey, where you can lie down, close your eyes and listen. There is no need to speak or perform. You are welcome to take part at your own pace.
@@ -241,7 +241,7 @@ Rest and listen to the sound of shamanic crystal bowls in a quiet Sydney session
 
 Come and rest in the sound of shamanic crystal bowls at a sound bath in Sydney, led by Vanessa Yana Kuntur of Inca Medicine.
 
-Vanessa has seven years of training in South American ancestral medicines, including six years of study at the Inca Medicine School in Cusco, Peru. Her sound baths draw on Q’ero-inspired practice and a respect for nature and the elements.
+Vanessa has eight years of training in South American ancestral medicines, including six years of study at the Inca Medicine School in Cusco, Peru. Her sound baths draw on Q’ero-inspired practice and a respect for nature and the elements.
 
 **What to expect**
 A sound bath is a simple, quiet practice. You lie down, close your eyes if you like, and listen while the crystal bowls are played around the room. There is nothing to do and nothing to get right. The session is held for rest and reflection.
